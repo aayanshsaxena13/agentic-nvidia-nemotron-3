@@ -16,7 +16,7 @@ rules = skill.read()
 skill.close()
 
 @eel.expose
-def agenticAI(prompt):
+def agentic_ai(prompt):
     print('Received a prompt')
     response = client.chat.send(
         model="nvidia/nemotron-3-ultra-550b-a55b:free",
