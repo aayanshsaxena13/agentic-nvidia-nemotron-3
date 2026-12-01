@@ -5,7 +5,7 @@ import json
 import eel
 
 dotenv.load_dotenv()
-eel.init('web')
+eel.init('dist')
 
 apiKey = os.getenv("API_KEY")
 client = OpenRouter(api_key=apiKey)
@@ -34,6 +34,6 @@ def agentic_ai(prompt):
         with open(x['filePath'], "w") as f:
             f.write(x['code'])
     
-    return "Successfully implemented your request."
+    return "✅ Successfully implemented your request."
 
 eel.start('index.html', size=(1600, 900))
