@@ -2099,3 +2099,7 @@
     display: none;
     /* Chrome, Safari and Opera */
 }
+
+.bg-gray-400 {
+    background-color: var(--color-slate-400);
+}
